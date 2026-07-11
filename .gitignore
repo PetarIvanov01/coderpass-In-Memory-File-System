@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+coverage/
+.vitest/
+
+# publishing artifacts (not part of the challenge repo)
+payload.json
+api_response.json
+tests.tar.gz
+tests_base64.txt
+**/bin/
+**/obj/
